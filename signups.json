@@ -1,0 +1,207 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Community Service Day",
+      "date": "2025-05-30",
+      "time": "09:00",
+      "location": "Community Center",
+      "contactPerson": "Sarah Johnson",
+      "description": "Help with community cleanup and volunteer activities",
+      "category": "service",
+      "tags": [
+        1,
+        2
+      ],
+      "slots": 10,
+      "positions": [],
+      "emailNotifications": true,
+      "createdBy": "manager@cityoffice.gov",
+      "createdAt": "2025-06-05T08:00:00.000Z"
+    },
+    {
+      "title": "4th of July",
+      "date": "2025-07-04",
+      "time": "09:00",
+      "description": "Join us as we Serve our community for the 4th of July!",
+      "category": "community",
+      "slots": 2,
+      "positions": [
+        {
+          "id": 1,
+          "name": "Drink server",
+          "slots": 1,
+          "signups": []
+        },
+        {
+          "id": 2,
+          "name": "Burger friller",
+          "slots": 1,
+          "signups": []
+        }
+      ],
+      "emailNotifications": false,
+      "tags": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "8"
+      ],
+      "createdBy": "jonesdi@pd13.state.fl.us",
+      "createdAt": "2025-06-10T16:53:16.159Z",
+      "updatedAt": "2025-06-10T16:53:16.159Z",
+      "id": 1749574396159
+    },
+    {
+      "title": "Lisa Speaking Engagement Cafe Con Tampa",
+      "date": "2025-07-18",
+      "time": "08:00",
+      "description": "Speaking about mental health in the criminal justice system.",
+      "category": "educational",
+      "slots": 250,
+      "positions": [
+        {
+          "id": 1,
+          "name": "Attend",
+          "slots": 250,
+          "signups": []
+        }
+      ],
+      "emailNotifications": false,
+      "tags": [],
+      "createdBy": "johnsona@pd13.state.fl.us",
+      "createdAt": "2025-07-10T13:58:28.339Z",
+      "updatedAt": "2025-07-10T13:58:28.339Z",
+      "id": 1752155908339
+    }
+  ],
+  "signups": {
+    "1749574396159": [
+      {
+        "name": "milton clary",
+        "email": "clarym@pd13.state.fl.us",
+        "position": "1",
+        "positionText": "Drink server",
+        "comments": "i can bring cups",
+        "timestamp": "2025-06-10T16:59:08.243Z"
+      }
+    ],
+    "1752155908339": [
+      {
+        "name": "Alexandra Johnson",
+        "email": "johnsona@pd13.state.fl.us",
+        "position": "1",
+        "positionText": "Attend",
+        "comments": "",
+        "timestamp": "2025-07-10T13:59:34.505Z"
+      }
+    ]
+  },
+  "tags": [
+    {
+      "id": 1,
+      "name": "Volunteer Opportunity",
+      "color": "#9B59B6",
+      "description": "",
+      "createdBy": "system",
+      "createdAt": "2025-06-05T08:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "name": "Family Friendly",
+      "color": "#E74C3C",
+      "description": "",
+      "createdBy": "system",
+      "createdAt": "2025-06-05T08:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "name": "Weekend Event",
+      "color": "#F39C12",
+      "description": "",
+      "createdBy": "system",
+      "createdAt": "2025-06-05T08:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": 4,
+      "name": "Evening Event",
+      "color": "#8E44AD",
+      "description": "",
+      "createdBy": "system",
+      "createdAt": "2025-06-05T08:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": 5,
+      "name": "Outdoor Activity",
+      "color": "#27AE60",
+      "description": "",
+      "createdBy": "system",
+      "createdAt": "2025-06-05T08:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": 6,
+      "name": "Training Required",
+      "color": "#E67E22",
+      "description": "",
+      "createdBy": "system",
+      "createdAt": "2025-06-05T08:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": 7,
+      "name": "Physical Activity",
+      "color": "#3498DB",
+      "description": "",
+      "createdBy": "system",
+      "createdAt": "2025-06-05T08:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": 8,
+      "name": "Food Service",
+      "color": "#1ABC9C",
+      "description": "",
+      "createdBy": "system",
+      "createdAt": "2025-06-05T08:00:00.000Z",
+      "isActive": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "community",
+      "name": "Community Events & Celebrations",
+      "color": "linear-gradient(135deg, #4CAF50, #8BC34A)",
+      "description": "Parades, festivals, holiday events, toy drives"
+    },
+    {
+      "id": "service",
+      "name": "Service & Volunteer Opportunities",
+      "color": "linear-gradient(135deg, #2196F3, #03A9F4)",
+      "description": "Paint Your Heart Out Tampa, Trinity Cafe, food drives"
+    },
+    {
+      "id": "educational",
+      "name": "Educational & Awareness Events",
+      "color": "linear-gradient(135deg, #FF9800, #FFC107)",
+      "description": "Speaking engagements, wellness fairs, voter registration"
+    },
+    {
+      "id": "civic",
+      "name": "Civic Engagement",
+      "color": "linear-gradient(135deg, #9C27B0, #E91E63)",
+      "description": "City council meetings, town halls"
+    },
+    {
+      "id": "office",
+      "name": "Office-Sponsored Events",
+      "color": "linear-gradient(135deg, #009688, #4DB6AC)",
+      "description": "Swearing-in ceremonies, intern recognition, bingo days"
+    }
+  ]
+}
